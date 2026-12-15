@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pyvisgrid
-  version: 0.2.1
+  version: "0.3.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/pyvisgrid-${{ version }}.tar.gz
-  sha256: c3611a5065e7b8fa85a919079bdd5fe73af3407a686cbb57fe65b642704c2286
+  sha256: aa7a3fa35ca269e0ecb1a616c41df2e5539152f4494fd12121b8df54045ed574
 
 build:
   noarch: python
@@ -26,6 +26,7 @@ requirements:
   run:
     - python >=${{ python_min }}
     - astropy-base >=6.1.0
+    - cartopy >=0.25.0
     - click >=8.2.1
     - h5py >=3.14.0
     - matplotlib-base >=3.10.5
@@ -37,7 +38,8 @@ requirements:
     - toml >=0.10.2
     - pytorch >=2.8.0
     - tqdm >=4.67.1
-
+    - radionets-radiotools >=0.3.0
+    
 tests:
   - python:
       imports:
