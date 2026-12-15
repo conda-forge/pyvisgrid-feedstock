@@ -26,6 +26,7 @@ requirements:
   run:
     - python >=${{ python_min }}
     - astropy-base >=6.1.0
+    - cartopy >=0.25.0
     - click >=8.2.1
     - h5py >=3.14.0
     - matplotlib-base >=3.10.5
@@ -37,7 +38,8 @@ requirements:
     - toml >=0.10.2
     - pytorch >=2.8.0
     - tqdm >=4.67.1
-
+    - radionets-radiotools >=0.3.0
+    
 tests:
   - python:
       imports:
